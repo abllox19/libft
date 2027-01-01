@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   libft.h                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: idioumas <idioumas@student.42.fr>          +#+  +:+       +#+        */
+/*   By: asoumare <asoumare@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2023/11/08 11:09:07 by asoumare          #+#    #+#             */
-/*   Updated: 2025/02/25 13:14:35 by idioumas         ###   ########.fr       */
+/*   Updated: 2025/02/25 13:14:35 by asoumare         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -56,6 +56,7 @@ void				ft_putnbr_fd(int n, int fd);
 void				ft_putstr_fd(char *s, int fd);
 char				**ft_split(char const *s, char c);
 char				*ft_strrchr(const char *s, int c);
+char				*ft_strcpy(char *dst, const char *src);
 char				*ft_strdup(const char *src);
 void				ft_striteri(char *s, void (*f)(unsigned int, char *));
 char				*ft_strjoin(char const *s1, char const *s2);
@@ -101,7 +102,7 @@ void				create_list(t_list **list, int fd);
 /*		print	*/
 
 int					ft_printf(const char *format, ...);
-int					ft_formats(va_list args, const char format);
+int					ft_tri(va_list args, const char format);
 
 int					ft_print_c(int c);
 int					ft_print_str(char *str);

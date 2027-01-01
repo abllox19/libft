@@ -12,7 +12,7 @@
 
 #include "libft.h"
 #include <stdlib.h>
-#include <stdio.h>//TODO
+#include <stdio.h>
 
 /*
  * Polish linked list for next call
